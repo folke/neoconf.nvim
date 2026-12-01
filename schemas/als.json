@@ -320,6 +320,27 @@
       "scope": "window",
       "type": "boolean"
     },
+    "ada.projectView.sortOrder": {
+      "default": "nameAscending",
+      "description": "Choose the sorting order for both Project view layouts. The hierarchy and semantic groups are preserved.",
+      "enum": [
+        "nameAscending",
+        "nameDescending",
+        "projectOrder"
+      ],
+      "enumDescriptions": [
+        "Sort names in ascending order within each group.",
+        "Sort names in descending order within each group.",
+        "Use the order supplied by the project model within each group."
+      ],
+      "enumItemLabels": [
+        "Name (A–Z)",
+        "Name (Z–A)",
+        "Project Order"
+      ],
+      "scope": "window",
+      "type": "string"
+    },
     "ada.rangeFormatting.formatChoice": {
       "default": null,
       "enum": [
