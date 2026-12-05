@@ -1676,6 +1676,11 @@
       "description": "Show Rust Dependencies in the Explorer view.",
       "type": "boolean"
     },
+    "rust-analyzer.showOutdatedToolchainNotification": {
+      "default": true,
+      "description": "Show a notification when a workspace uses a toolchain older than the minimum version supported by rust-analyzer.",
+      "type": "boolean"
+    },
     "rust-analyzer.showRequestFailedErrorNotification": {
       "default": true,
       "description": "Show error notifications when requests fail.",
