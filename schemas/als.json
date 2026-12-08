@@ -290,6 +290,12 @@
       "scope": "window",
       "type": "boolean"
     },
+    "ada.projectView.hierarchicalDirectories": {
+      "default": false,
+      "description": "Nest source directories within each project in the Files layout. This also applies in Flat Mode.",
+      "scope": "window",
+      "type": "boolean"
+    },
     "ada.projectView.mode": {
       "default": "files",
       "description": "Choose the layout of the Project view.",

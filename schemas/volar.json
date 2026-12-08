@@ -106,6 +106,14 @@
       "markdownDescription": "%configuration.inlayHints.vBindShorthand%",
       "type": "boolean"
     },
+    "vue.server.excludeStyleLanguages": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "markdownDescription": "%configuration.server.excludeStyleLanguages%",
+      "type": "array"
+    },
     "vue.server.includeLanguages": {
       "default": [
         "vue"
