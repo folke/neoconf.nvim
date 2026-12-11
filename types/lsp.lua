@@ -15320,6 +15320,8 @@
 -- default = {}
 -- ```
 ---@field rules table
+-- Languages analyzed in standalone mode, when not connected to SonarQube Server or Cloud. Leave unset to use the default languages. Use the Standalone Mode view to change it.
+---@field standaloneEnabledLanguages string[]
 -- Files whose name match this [glob pattern](https://docs.oracle.com/javase/tutorial/essential/io/fileOps.html#glob) are considered as test files by analyzers. Most rules are *not* evaluated on test files.
 -- 
 -- In [Connected Mode](command:SonarLint.HelpAndFeedbackLinkClicked?%22connectedModeDocs%22), this setting is configured **on the server-side** and shared among all contributors.
