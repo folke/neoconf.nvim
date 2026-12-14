@@ -107,6 +107,11 @@
       "markdownDeprecationMessage": "This setting is **deprecated**. Use `#FSharp.codeLenses.references.enabled#` instead.",
       "type": "boolean"
     },
+    "FSharp.enableTestingPlatform": {
+      "default": false,
+      "description": "EXPERIMENTAL. Runs tests through the Microsoft.Testing.Platform server protocol for projects that set IsTestingPlatformApplication. Requires restart.",
+      "type": "boolean"
+    },
     "FSharp.enableTouchBar": {
       "default": true,
       "description": "Enables TouchBar integration of build/run/debug buttons",

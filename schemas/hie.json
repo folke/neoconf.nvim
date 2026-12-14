@@ -1208,7 +1208,7 @@
       "type": "boolean"
     },
     "haskell.promptBeforeDownloads": {
-      "default": "true",
+      "default": true,
       "markdownDescription": "Prompt before performing any downloads.",
       "scope": "machine",
       "type": "boolean"

@@ -2780,6 +2780,8 @@
 -- default = true
 -- ```
 ---@field enableReferenceCodeLens boolean
+-- EXPERIMENTAL. Runs tests through the Microsoft.Testing.Platform server protocol for projects that set IsTestingPlatformApplication. Requires restart.
+---@field enableTestingPlatform boolean
 -- Enables TouchBar integration of build/run/debug buttons
 -- 
 -- ```lua
@@ -4494,7 +4496,7 @@
 -- Prompt before performing any downloads.
 -- 
 -- ```lua
--- default = "true"
+-- default = true
 -- ```
 ---@field promptBeforeDownloads boolean
 -- An optional path where downloaded metadata will be stored. Check the default value [here](https://github.com/haskell/vscode-haskell#downloaded-binaries)
