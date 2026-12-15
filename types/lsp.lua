@@ -15286,7 +15286,7 @@
 -- ```
 ---@field automaticAnalysis boolean
 ---@field connectedMode _.lspconfig.settings.sonarlint.ConnectedMode
--- By sharing anonymous SonarQube for IDE usage statistics and error data, you help us understand how SonarQube for IDE is used so we can improve the plugin to work even better for you. This data is aggregated and does not contain source code, IP addresses, or any personally identifying information. We utilize Sentry for crash tracking. Check this box to opt-out of this collection. See a [sample of the data](https://github.com/SonarSource/sonarlint-vscode/blob/master/telemetry-sample.md).
+-- By sharing anonymous SonarQube for IDE usage statistics and error data, you help us understand how SonarQube for IDE is used so we can improve the plugin to work even better for you. This data does not contain source code, IP addresses, or any personally identifying information. We utilize Sentry for crash tracking. Check this box to opt-out of this collection. See a [sample of the data](https://github.com/SonarSource/sonarlint-vscode/blob/master/telemetry-sample.md).
 ---@field disableTelemetry boolean
 -- If enabled, by default, [focusing on new code](https://docs.sonarsource.com/sonarqube-for-vs-code/using/investigating-issues/#focusing-on-new-code) shows issues introduced in the last 30 days.
 -- 
@@ -18587,6 +18587,8 @@
 ---@field inlayHints _.lspconfig.settings.volar.InlayHints
 ---@field server _.lspconfig.settings.volar.Server
 ---@field suggest _.lspconfig.settings.volar.Suggest
+-- %configuration.syntaxHighlightingOnly%
+---@field syntaxHighlightingOnly boolean
 ---@field trace _.lspconfig.settings.volar.Trace
 ---@field welcome _.lspconfig.settings.volar.Welcome
 

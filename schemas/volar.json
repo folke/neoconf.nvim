@@ -167,6 +167,12 @@
       "markdownDescription": "%configuration.suggest.propNameCasing%",
       "type": "string"
     },
+    "vue.syntaxHighlightingOnly": {
+      "default": false,
+      "markdownDescription": "%configuration.syntaxHighlightingOnly%",
+      "scope": "window",
+      "type": "boolean"
+    },
     "vue.trace.server": {
       "default": "off",
       "enum": [
