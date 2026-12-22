@@ -35,16 +35,16 @@
       "type": "boolean"
     },
     "wgsl-analyzer.diagnostics.external.naga.version": {
-      "default": "0.29",
+      "default": "0.31",
       "enum": [
-        "0.28",
         "0.29",
-        "0.30"
+        "0.30",
+        "0.31"
       ],
       "enumDescriptions": [
-        "Naga version 28",
         "Naga version 29",
-        "Naga version 30"
+        "Naga version 30",
+        "Naga version 31"
       ],
       "markdownDescription": "Naga version used for validation.",
       "type": "string"

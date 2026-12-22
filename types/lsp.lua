@@ -19922,9 +19922,9 @@
 -- Naga version used for validation.
 -- 
 -- ```lua
--- default = "0.29"
+-- default = "0.31"
 -- ```
----@field version "0.28" | "0.29" | "0.30"
+---@field version "0.29" | "0.30" | "0.31"
 
 ---@class _.lspconfig.settings.wgls_analyzer.External
 ---@field naga _.lspconfig.settings.wgls_analyzer.Naga
