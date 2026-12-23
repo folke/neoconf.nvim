@@ -30,7 +30,7 @@
       "enumDescriptions": [
         "Load only the component required to load the file you open in the editor. Might fail if you open components that require a currently unloaded component.",
         "Load components on demand that are required to load the files open in your editor.",
-        "Load the whole project at once. Experimental and might contain more bugs"
+        "Load the whole project at once. Experimental and might have bugs."
       ],
       "scope": "resource",
       "type": "string"
@@ -172,6 +172,18 @@
     "haskell.plugin.cabal.symbolsOn": {
       "default": true,
       "description": "Enables cabal symbols",
+      "scope": "resource",
+      "type": "boolean"
+    },
+    "haskell.plugin.cabal.willCreateFilesOn": {
+      "default": true,
+      "description": "Enables cabal on file creation",
+      "scope": "resource",
+      "type": "boolean"
+    },
+    "haskell.plugin.cabal.willRenameFilesOn": {
+      "default": true,
+      "description": "Enables cabal on file rename",
       "scope": "resource",
       "type": "boolean"
     },
@@ -452,6 +464,18 @@
     "haskell.plugin.rename.renameOn": {
       "default": true,
       "description": "Enables rename rename",
+      "scope": "resource",
+      "type": "boolean"
+    },
+    "haskell.plugin.rename.willRenameFilesOn": {
+      "default": true,
+      "description": "Enables rename on file rename",
+      "scope": "resource",
+      "type": "boolean"
+    },
+    "haskell.plugin.retrie.globalOn": {
+      "default": true,
+      "description": "Enables retrie plugin",
       "scope": "resource",
       "type": "boolean"
     },
@@ -1245,7 +1269,7 @@
     },
     "haskell.sessionLoading": {
       "default": "multipleComponents",
-      "deprecationMessage": "Prefer `haskell.componentsLoading` in HLS 2.15.0.0 or newer. This option will keep working with HLS 2.15.0.0.",
+      "deprecationMessage": "Prefer `haskell.componentsLoading` in HLS 2.15.0.0 or newer. This option will keep working with HLS 2.15.0.0 and 2.16.0.0.",
       "description": "Preferred approach for loading package components. Setting this to 'multipleComponents' allows the build tool (such as `cabal` or `stack`) to [load multiple components at once](https://github.com/haskell/cabal/pull/8726), which is a significant improvement.",
       "enum": [
         "singleComponent",
