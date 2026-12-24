@@ -34,21 +34,6 @@
       "markdownDescription": "Whether to show diagnostics from naga about validation.",
       "type": "boolean"
     },
-    "wgsl-analyzer.diagnostics.external.naga.version": {
-      "default": "0.31",
-      "enum": [
-        "0.29",
-        "0.30",
-        "0.31"
-      ],
-      "enumDescriptions": [
-        "Naga version 29",
-        "Naga version 30",
-        "Naga version 31"
-      ],
-      "markdownDescription": "Naga version used for validation.",
-      "type": "string"
-    },
     "wgsl-analyzer.diagnostics.external.tintErrors": {
       "default": false,
       "markdownDescription": "Whether to show Tint shader compiler's messages.",
@@ -65,11 +50,6 @@
     "wgsl-analyzer.diagnostics.semanticErrors": {
       "default": true,
       "markdownDescription": "Whether to show diagnostics about the code semantics.",
-      "type": "boolean"
-    },
-    "wgsl-analyzer.extensions.shaderInt64": {
-      "default": true,
-      "markdownDescription": "Whether to enable u64 and i64 scalar types.",
       "type": "boolean"
     },
     "wgsl-analyzer.initializeStopped": {
